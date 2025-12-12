@@ -1,0 +1,51 @@
+
+> bee2beep@0.0.0 start
+> ng serve
+
+Component HMR has been enabled, see https://angular.dev/hmr for more info.
+❯ Building...
+✔ Building...
+Browser bundles
+Initial chunk files  | Names            |  Raw size
+polyfills.js         | polyfills        |  89.77 kB |
+main.js              | main             |  47.27 kB |
+styles.css           | styles           |  96 bytes |
+
+                     | Initial total    | 137.14 kB
+
+
+Server bundles
+Initial chunk files  | Names            |  Raw size
+polyfills.server.mjs | polyfills.server | 567.22 kB |
+main.server.mjs      | main.server      |  48.60 kB |
+server.mjs           | server           |   1.86 kB |
+
+Application bundle generation complete. [2.652 seconds]
+
+Watch mode enabled. Watching for file changes...
+NOTE: Raw file sizes do not reflect development server per-request transformations.
+12:46:32 AM [vite] (client) Re-optimizing dependencies because lockfile has changed
+12:46:32 AM [vite] (ssr) Re-optimizing dependencies because lockfile has changed
+  ➜  Local:   http://localhost:4200/
+Error: NG0401: Missing Platform: This may be due to using `bootstrapApplication` on the server without passing a `BootstrapContext`. Please make sure that `bootstrapApplication` is called with a `context` argument.
+    at internalCreateApplication (/app/.angular/cache/19.2.19/bee2beep/vite/deps_ssr/chunk-36Y6ZFWE.js:34962:11)
+    at bootstrapApplication (/app/.angular/cache/19.2.19/bee2beep/vite/deps_ssr/chunk-V2O7YAHP.js:5952:35)
+    at bootstrap (/app/src/main.server.ts:5:25)
+    at eval (/app/.angular/cache/19.2.19/bee2beep/vite/deps_ssr/chunk-YKMOONSA.js:10879:32)
+    at Generator.next (<anonymous>)
+    at eval (/app/.angular/cache/19.2.19/bee2beep/vite/deps_ssr/chunk-YHCV7DAQ.js:85:61)
+    at new ZoneAwarePromise (/app/.angular/vite-root/bee2beep/node_modules/zone.js/fesm2015/zone-node.js:1420:25)
+    at __async (/app/.angular/cache/19.2.19/bee2beep/vite/deps_ssr/chunk-YHCV7DAQ.js:69:10)
+    at getRoutesFromAngularRouterConfig (/app/.angular/cache/19.2.19/bee2beep/vite/deps_ssr/chunk-YKMOONSA.js:10851:17)
+    at eval (/app/.angular/cache/19.2.19/bee2beep/vite/deps_ssr/chunk-YKMOONSA.js:10999:17)
+Error: NG0401: Missing Platform: This may be due to using `bootstrapApplication` on the server without passing a `BootstrapContext`. Please make sure that `bootstrapApplication` is called with a `context` argument.
+    at internalCreateApplication (/app/.angular/cache/19.2.19/bee2beep/vite/deps_ssr/chunk-36Y6ZFWE.js:34962:11)
+    at bootstrapApplication (/app/.angular/cache/19.2.19/bee2beep/vite/deps_ssr/chunk-V2O7YAHP.js:5952:35)
+    at bootstrap (/app/src/main.server.ts:5:25)
+    at eval (/app/.angular/cache/19.2.19/bee2beep/vite/deps_ssr/chunk-YKMOONSA.js:10879:32)
+    at Generator.next (<anonymous>)
+    at eval (/app/.angular/cache/19.2.19/bee2beep/vite/deps_ssr/chunk-YHCV7DAQ.js:85:61)
+    at new ZoneAwarePromise (/app/.angular/vite-root/bee2beep/node_modules/zone.js/fesm2015/zone-node.js:1420:25)
+    at __async (/app/.angular/cache/19.2.19/bee2beep/vite/deps_ssr/chunk-YHCV7DAQ.js:69:10)
+    at getRoutesFromAngularRouterConfig (/app/.angular/cache/19.2.19/bee2beep/vite/deps_ssr/chunk-YKMOONSA.js:10851:17)
+    at eval (/app/.angular/cache/19.2.19/bee2beep/vite/deps_ssr/chunk-YKMOONSA.js:10999:17)
